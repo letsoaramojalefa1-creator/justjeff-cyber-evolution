@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en-ZA"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Security investigations — JustJeff Cyber</title><meta name="description" content="Security investigations by Mojalefa L. Letsoara. Explore the projects, investigations and field notes behind JustJeff Cyber.">
+<link rel="canonical" href="https://letsoaramojalefa1-creator.github.io/justjeff-cyber-evolution/writeups.html"><meta property="og:title" content="Security investigations — JustJeff Cyber"><meta property="og:description" content="Security investigations by Mojalefa L. Letsoara. Explore the projects, investigations and field notes behind JustJeff Cyber."><meta property="og:url" content="https://letsoaramojalefa1-creator.github.io/justjeff-cyber-evolution/writeups.html"><meta property="og:image" content="https://letsoaramojalefa1-creator.github.io/justjeff-cyber-evolution/assets/share.jpg">
+<link rel="icon" href="assets/icon.svg"><link rel="preload" as="font" type="font/ttf" crossorigin href="assets/montserrat.ttf">
+<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/extra.css"><link rel="stylesheet" href="css/pages.css"><link rel="stylesheet" href="css/edition.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Security investigations \u2014 JustJeff Cyber", "url": "https://letsoaramojalefa1-creator.github.io/justjeff-cyber-evolution/writeups.html", "mainEntity": {"@type": "Person", "name": "Mojalefa L. Letsoara", "sameAs": ["https://github.com/Justjeff211", "https://www.linkedin.com/in/mojalefa-l-letsoara283b5a211/"]}}</script>
+</head><body id="top"><a href="#content" class="skip">Skip to content</a>
+<nav class="mast" aria-label="Main"><a class="mark" href="index.html">JUSTJEFF <b>CYBER.</b></a>
+<button id="menu" aria-controls="links" aria-expanded="false" hidden>Menu</button><div id="links"><a href="index.html#about">About</a><a href="index.html#capabilities">Expertise</a><a href="index.html#projects">Work</a><a href="certifications.html">Credentials</a><a href="journal.html">Journal</a><a href="journey.html">Journey</a><a href="index.html#contact">Contact</a></div>
+<a class="download" href="assets/cv/Mojalefa-Letsoara-CV.pdf" download>Download CV ↓</a><button data-theme-toggle aria-label="Light theme" aria-pressed="false" title="Switch theme">◐</button><progress aria-label="Reading progress" value="0"></progress></nav>
+<main id="content" tabindex="-1"><header class="page-hero">
+  <div class="main">
+    <div class="page-hero-tag reveal">Write-ups</div>
+    <h1 class="reveal reveal-d1">Alert to <strong>investigation</strong>.</h1>
+    <p class="page-hero-sub reveal reveal-d2">
+      Investigating, correlating, analysing and documenting findings clearly enough that someone
+      else could pick up where I left off.
+    </p>
+  </div>
+</header>
+
+<section class="section" id="writeup-list" style="padding-top:0;">
+  <div class="main">
+    <div class="writeup-list">
+      <a href="https://github.com/Justjeff211/conti-ransomware-writeup" class="writeup-row reveal" target="_blank" rel="noopener"><div>
+          <div class="writeup-title">Conti Ransomware Investigation, Splunk SIEM Threat Detection</div>
+          <div class="writeup-desc">A full SOC investigation into a Conti ransomware compromise of a Microsoft Exchange server: 28,145 events analysed in Splunk 8.2.2 across Windows Security, Sysmon, IIS and Exchange logs. The attack chain ran from three exploited CVEs (CVE-2020-0796, CVE-2018-13374, CVE-2018-13379) through a trojanised cmd.exe and a deployed web shell, to credential harvesting and LSASS injection, with an 11-day minimum dwell time before encryption. Written up as a 24-page technical report with 30 numbered figures.</div>
+          <ul class="writeup-tags"><li>Splunk</li><li>Log Correlation</li><li>Incident Response</li><li>Sysmon</li><li>MITRE ATT&amp;CK</li></ul>
+        </div>
+        <span class="tile-link" style="margin-top:0;">View on GitHub<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M7 7h10v10"/></svg></span></a>
+      <a href="https://github.com/Justjeff211/Threat-Detection-Log-Analysis-Using-Splunk-SIEM" class="writeup-row reveal" target="_blank" rel="noopener"><div>
+          <div class="writeup-title">Threat Detection &amp; Log Analysis Using Splunk SIEM</div>
+          <div class="writeup-desc">A Tier 1 SOC investigation simulation: 112 Apache access log entries ingested into Splunk and analysed with 9 custom SPL queries, surfacing 14 HTTP 500 errors and 4 successful DELETE operations against /api/users across 112 unique IPs. Documented as a formal P1 incident report with prioritised remediation recommendations.</div>
+          <ul class="writeup-tags"><li>Splunk</li><li>SPL</li><li>Log Analysis</li><li>HTTP Forensics</li></ul>
+        </div>
+        <span class="tile-link" style="margin-top:0;">View on GitHub<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M7 7h10v10"/></svg></span></a>
+      <a href="https://github.com/Justjeff211/legacy-account-recovery-ato-case-study" class="writeup-row reveal" target="_blank" rel="noopener"><div>
+          <div class="writeup-title">Legacy Account Recovery, ATO Case Study</div>
+          <div class="writeup-desc">A SOC case study on identity-based attacks inspired by the 2013 iCloud breach. Maps a full account-takeover attack chain to MITRE ATT&amp;CK and NIST, phase by phase, then writes a SOC detection rule for each phase rather than stopping at the description of the attack.</div>
+          <ul class="writeup-tags"><li>MITRE ATT&amp;CK</li><li>NIST</li><li>Identity Security</li><li>Threat Modeling</li></ul>
+        </div>
+        <span class="tile-link" style="margin-top:0;">View on GitHub<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M7 7h10v10"/></svg></span></a>
+      <a href="https://github.com/Justjeff211/mailshield-soc-soar-lab" class="writeup-row reveal" target="_blank" rel="noopener"><div>
+          <div class="writeup-title">MailShield SOC &amp; SOAR Lab</div>
+          <div class="writeup-desc">Enterprise email security work covering synthetic email analysis, Splunk detection engineering, IOC enrichment against AbuseIPDB, VirusTotal and Talos, CyberChef decoding, risk scoring and incident closure. I deliberately left risk-score discrepancies visible in the output rather than tuning the project to produce an expected result, since the point was to expose the model's actual limitations, not hide them. Shuffle automation is the current area of active development on this one.</div>
+          <ul class="writeup-tags"><li>Splunk</li><li>IOC Enrichment</li><li>Risk Scoring</li><li>Shuffle</li></ul>
+        </div>
+        <span class="tile-link" style="margin-top:0;">View on GitHub<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M7 7h10v10"/></svg></span></a>
+      <div class="writeup-row reveal"><div>
+          <div class="writeup-title">File &amp; Hash Threat Intelligence Analysis</div>
+          <div class="writeup-desc">Practical malware triage and threat intelligence work using VirusTotal, MalwareBazaar and Hybrid Analysis: SHA256 verification, static analysis with BLint, sandbox analysis, IOC extraction and MITRE ATT&amp;CK mapping. Case samples examined include BlackMoon, IcedID, a double-extension social engineering payload, and Akira ransomware.</div>
+          <ul class="writeup-tags"><li>VirusTotal</li><li>MalwareBazaar</li><li>Static Analysis</li><li>MITRE ATT&amp;CK</li></ul>
+        </div>
+        <span class="tile-link" style="margin-top:0;">View on GitHub<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M7 7h10v10"/></svg></span></div>
+      <div class="writeup-row reveal"><div>
+          <div class="writeup-title">Malware Analysis Field Guide, Static, Dynamic &amp; Threat Hunting</div>
+          <div class="writeup-desc">A working intake-to-report methodology: hash verification, magic bytes, strings and entropy checks, import table review, then dynamic analysis with ProcMon, Wireshark and Any.Run, YARA rule writing, IOC extraction and documentation, and threat hunting off the back of it.</div>
+          <ul class="writeup-tags"><li>YARA</li><li>ProcMon</li><li>Wireshark</li><li>Any.Run</li></ul>
+        </div>
+        <span class="tile-link" style="margin-top:0;">View on GitHub<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M7 7h10v10"/></svg></span></div>
+      <a href="https://github.com/Justjeff211/TryHackMe-Writeups" class="writeup-row reveal" target="_blank" rel="noopener"><div>
+          <div class="writeup-title">TryHackMe Write-ups</div>
+          <div class="writeup-desc">A running collection of DFIR, malware analysis, memory forensics and reverse-engineering write-ups, worked from a SOC analyst's perspective rather than a pure CTF angle.</div>
+          <ul class="writeup-tags"><li>DFIR</li><li>Malware Analysis</li><li>Memory Forensics</li><li>Reverse Engineering</li></ul>
+        </div>
+        <span class="tile-link" style="margin-top:0;">View on GitHub<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M7 7h10v10"/></svg></span></a>
+      <a href="https://github.com/Justjeff211/A-Scandal-KC7Cyber" class="writeup-row reveal" target="_blank" rel="noopener"><div>
+          <div class="writeup-title">A Scandal, KC7 Cyber</div>
+          <div class="writeup-desc">A KC7 investigation exercise built around attacker behaviour, event correlation and end-to-end incident analysis using KQL.</div>
+          <ul class="writeup-tags"><li>KQL</li><li>Event Correlation</li><li>Incident Analysis</li></ul>
+        </div>
+        <span class="tile-link" style="margin-top:0;">View on GitHub<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M7 7h10v10"/></svg></span></a>
+    </div>
+
+    <div style="text-align:center;margin-top:48px;" class="reveal">
+      <a href="https://github.com/Justjeff211?tab=repositories" class="btn-secondary" target="_blank" rel="noopener">All Repositories on GitHub</a>
+    </div>
+  </div>
+</section>
+
+<section class="essay" id="after-hours"><div class="kicker">TryHackMe</div><h2>After Hours</h2><a class="more" href="https://github.com/Justjeff211/TryHackMe-Writeups/blob/main/writeups/After%20Hours.md">Read the investigation ↗</a></section><section class="essay" id="investigations"><div class="kicker">Investigations</div><h2>An alert is only the beginning.</h2><p>An alert tells me that something deserves attention. It doesn't automatically tell me what happened.</p><p>That's where the investigation begins. I want to understand the surrounding activity, establish the timeline, determine the scope and support my conclusions with evidence.</p><p>The report should make sense to someone who wasn't sitting in front of the logs with me.</p><ol class="steps"><li>Identify the alert</li><li>Triage</li><li>Collect evidence</li><li>Investigate and correlate</li><li>Map to MITRE ATT&amp;CK</li><li>Recommend remediation</li><li>Report findings</li></ol><a class="more" href="writeups.html">Investigation archive ↗</a><a class="more" href="conti.html">Read the Conti timeline ↗</a></section></main>
+<footer class="end"><div><a class="more" href="https://github.com/Justjeff211">GitHub ↗</a><a class="more" href="https://www.linkedin.com/in/mojalefa-l-letsoara283b5a211/">LinkedIn ↗</a><a class="more" href="mailto:letsoaramojalefa8@outlook.com">Email ↗</a><a class="more" href="year-in-review/">Year in review ↗</a><a class="more" href="journal.html">Journal ↗</a></div><p>The work continues.<br>Mojalefa L. Letsoara.<br>JustJeff Cyber.</p><a href="#top">Back to top ↑</a></footer>
+<dialog><form method="dialog"><button>Close ×</button></form><img alt=""></dialog>
+<script src="js/main.js"></script><script src="js/edition.js"></script></body></html>
