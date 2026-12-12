@@ -179,3 +179,35 @@ html:not(.enhanced) .tile-toggle{display:none}
 .jump{position:fixed;bottom:18px;right:18px;z-index:40;background:var(--surface);border:1px solid var(--border);padding:10px 17px}
 .frost .opening:after{content:'';position:absolute;right:0;top:0;pointer-events:none;width:50%;height:100%;background:radial-gradient(circle at 53% 35%,var(--glow-yellow),transparent 30%),radial-gradient(circle at 54% 21%,var(--gold) 1px,transparent 2px),radial-gradient(circle at 78% 42%,var(--gold) 1px,transparent 2px),radial-gradient(circle at 68% 69%,var(--gold) 1px,transparent 2px);animation:breathe 17s alternate ease-in-out infinite;z-index:-1}
 @media(max-width:520px){#morph{font-size:3.18vw}.jump{right:8px;bottom:8px}}
+
+/* Rendered illustrations and original, expandable evidence diagrams */
+.practice .zoom{margin:0}
+.practice .zoom img{height:auto;max-height:none;mask-image:radial-gradient(ellipse 64% 67%,#111 68%,transparent 100%)}
+.practice ol{display:flex;justify-content:space-between;list-style:none;padding:0;gap:4px}
+.practice li{margin:0;font-size:clamp(.72rem,3.2vw,.85rem);font-weight:600;letter-spacing:-.025em}
+.practice b{display:block;font-size:.78rem;color:var(--light-blue);letter-spacing:.08em}
+.practice li:nth-child(3) b{color:var(--gold)}
+.tile .tile-visual,#flagship .tile-visual{height:auto;aspect-ratio:auto;padding:0}
+.tile-visual .zoom{margin:0;max-width:none;overflow:hidden}
+.tile-visual .zoom img{height:auto;max-height:none;display:block}
+.tile-visual .zoom:focus-visible{outline-offset:-4px}
+.tile-visual span{pointer-events:none}
+.schematic summary{padding:14px 6%;font-size:.84rem;cursor:pointer;color:var(--cyan);font-weight:600;border-bottom:1px solid var(--border)}
+.schematic summary:hover{color:var(--gold)}
+.diagram-art{background:#0d1428;cursor:zoom-in}
+.diagram-art svg{width:100%;display:block}
+dialog img{min-width:0;max-width:95vw;max-height:80dvh;object-fit:contain}
+@media(min-width:901px){
+ #flagship .tile{display:grid;grid-template-columns:54% 46%;align-items:center}
+ #flagship .tile-visual{grid-area:1/1;align-self:stretch}
+ #flagship .zoom,#flagship .zoom img{height:100%;object-fit:contain}
+ #flagship .tile-body{grid-area:1/2}
+ #flagship details{grid-area:2/1/3/3}
+ #flagship summary{padding-left:3%}
+}
+@media(max-width:800px){
+ .practice{margin:36px 0 26px}
+ .practice .zoom{margin-inline:-4vw}
+ .tile-visual .tile-hours{top:6px;left:auto;right:8px}
+ .tile-visual .tile-badge,.tile-visual .tile-hours{font-size:clamp(8px,2.3vw,11px);padding:4px 7px}
+}

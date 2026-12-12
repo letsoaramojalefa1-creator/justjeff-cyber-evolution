@@ -102,9 +102,12 @@ function show(media) {
 all('.zoom').forEach(link => link.onclick = e => {
   if (!viewer.showModal) return;
   e.preventDefault();
-  show(link.firstElementChild.cloneNode());
+  const full = new Image();
+  full.alt = link.firstElementChild.alt;
+  full.src = link.href;
+  show(full);
 });
-all('.tile-visual').forEach(el => {
+all('.diagram-art').forEach(el => {
   const svg = el.querySelector('svg');
   if (!svg) return;
   svg.setAttribute('preserveAspectRatio','xMidYMid meet');
